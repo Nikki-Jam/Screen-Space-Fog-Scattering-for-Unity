@@ -1,3 +1,5 @@
+![Nikki Jam — Screen Space Volumetric Light Scattering](assets/banner.png)
+
 # Screen Space Volumetric Light Scattering
 
 **English** · [Русский](README.ru.md)
