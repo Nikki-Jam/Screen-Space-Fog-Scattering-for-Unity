@@ -1,0 +1,13 @@
+{
+  "name": "com.nikkijam.ssvls",
+  "displayName": "Nikki Jam - Screen Space Volumetric Light Scattering",
+  "version": "1.0.0",
+  "unity": "6000.7",
+  "description": "Depth-aware redistribution of HDRP integrated volumetric lighting.",
+  "author": {
+    "name": "Nikki Jam"
+  },
+  "dependencies": {
+    "com.unity.render-pipelines.high-definition": "17.7.0"
+  }
+}

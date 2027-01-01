@@ -37,12 +37,12 @@ Other Unity versions, graphics APIs, and XR configurations have not been verifie
 
 ## Development status
 
-The effect is under development. This repository currently contains documentation and comparison images; the Unity source files and an installable package have not been published yet. The setup below applies once the effect files are available.
+The current source files are available in [SSVLS](SSVLS). The distribution ZIP has not been reimported into a clean Unity project. Area Light volumetric support is still in development.
 
 ## Setup
 
-1. Copy the SSVLS folder into your project’s `Assets` directory and wait for compilation to finish.
-2. Add **Nikki Jam → Screen Space Volumetric Light Scattering** to a Volume Profile.
+1. [Download SSVLS (ZIP)](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/raw/refs/heads/main/Downloads/SSVLS-1.0.0.zip), extract it, and copy its `Assets` folder into your Unity project root. Alternatively, copy the repository’s `SSVLS` folder and `SSVLS.meta` into your project’s `Assets` directory. Wait for compilation to finish.
+2. Select a **Volume** with an assigned Volume Profile. Click **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
 3. Click **Register in HDRP** if the Inspector reports that registration is missing. The effect belongs in **Before Post Process**.
 4. Enable Volumetric Fog and check the camera’s effective Frame Settings.
 5. Enable the **Intensity** override and set it to `1`.

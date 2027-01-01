@@ -35,12 +35,12 @@ SSVLS — эффект рассеивания объёмного света дл
 
 ## Статус разработки
 
-Эффект находится в разработке. Сейчас в репозитории опубликованы описание и сравнительные изображения; исходники Unity и установочный пакет пока не выложены. Инструкция ниже относится к настройке после получения файлов эффекта.
+Текущие исходники находятся в папке [SSVLS](SSVLS). Повторный импорт ZIP в чистый проект Unity пока не проверен. Поддержка объёмного света от Area Light остаётся в разработке.
 
 ## Подключение
 
-1. Скопируйте папку SSVLS в `Assets` проекта и дождитесь окончания компиляции.
-2. Добавьте **Nikki Jam → Screen Space Volumetric Light Scattering** в Volume Profile.
+1. [Скачайте SSVLS (ZIP)](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/raw/refs/heads/main/Downloads/SSVLS-1.0.0.zip), распакуйте архив и скопируйте его папку `Assets` в корень проекта Unity. Другой способ: скопируйте папку `SSVLS` и файл `SSVLS.meta` из репозитория в `Assets` вашего проекта. Дождитесь окончания компиляции.
+2. Выберите **Volume** с назначенным Volume Profile и нажмите **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
 3. Нажмите **Register in HDRP**, если Inspector сообщает об отсутствии регистрации. Эффект должен находиться в списке **Before Post Process**.
 4. Включите Volumetric Fog и проверьте действующие Frame Settings камеры.
 5. Включите переопределение **Intensity** и задайте значение `1`.

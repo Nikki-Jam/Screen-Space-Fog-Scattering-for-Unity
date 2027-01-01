@@ -1,0 +1,5 @@
+{
+  "name": "NikkiJam.SSVLS.Runtime",
+  "rootNamespace": "NikkiJam.SSVLS",
+  "references": ["Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.HighDefinition.Runtime"]
+}
