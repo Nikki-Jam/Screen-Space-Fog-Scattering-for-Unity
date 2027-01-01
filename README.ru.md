@@ -6,6 +6,12 @@ SSVLS — эффект рассеивания объёмного света дл
 
 Эффект использует готовое объёмное освещение HDRP и сохраняет исходную яркость ядра луча при расширении ореола. Работает как пользовательский постэффект и не требует Path Tracing.
 
+## Release
+
+**1.0 — начальный выпуск.**
+
+[Описание выпуска](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/tag/v1.0.0) · [Скачать ZIP](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/download/v1.0.0/SSVLS-1.0.0.zip)
+
 ## Сравнение
 
 ![SSVLS OFF / SSVLS ON — 1](assets/ssvls-01-off-on.png)
@@ -35,15 +41,38 @@ SSVLS — эффект рассеивания объёмного света дл
 
 ## Статус разработки
 
-Текущие исходники находятся в папке [SSVLS](SSVLS). Повторный импорт ZIP в чистый проект Unity пока не проверен. Поддержка объёмного света от Area Light остаётся в разработке.
+Исходники находятся в папке [SSVLS](SSVLS). Установка через Package Manager и импорт архива выпуска в чистый проект Unity пока не проверены. Поддержка объёмного света от Area Light остаётся в разработке.
+
+## Установка
+
+Выберите один способ установки.
+
+### Unity Package Manager
+
+1. Откройте **Window → Package Management → Package Manager**.
+2. В меню **+** выберите **Install package from git URL…** (в некоторых версиях Unity — **Add package from git URL…**).
+3. Вставьте ссылку и подтвердите установку:
+
+   ```text
+   https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity.git?path=/SSVLS#v1.0.0
+   ```
+
+Менеджер установит пакет версии `1.0.0` из папки `SSVLS` репозитория. Для этого Git должен быть установлен и доступен через системную переменную PATH.
+
+### Установка вручную
+
+1. Скачайте ZIP в разделе [Release](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/tag/v1.0.0) и распакуйте его.
+2. Скопируйте папку `SSVLS` и файл `SSVLS.meta` в `Assets` вашего проекта.
+3. Дождитесь завершения импорта и компиляции в Unity.
+
+Папку `SSVLS` и файл `SSVLS.meta` также можно скопировать из клона репозитория.
 
 ## Подключение
 
-1. [Скачайте SSVLS (ZIP)](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/raw/refs/heads/main/Downloads/SSVLS-1.0.0.zip), распакуйте архив и скопируйте его папку `Assets` в корень проекта Unity. Другой способ: скопируйте папку `SSVLS` и файл `SSVLS.meta` из репозитория в `Assets` вашего проекта. Дождитесь окончания компиляции.
-2. Выберите **Volume** с назначенным Volume Profile и нажмите **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
-3. Нажмите **Register in HDRP**, если Inspector сообщает об отсутствии регистрации. Эффект должен находиться в списке **Before Post Process**.
-4. Включите Volumetric Fog и проверьте действующие Frame Settings камеры.
-5. Включите переопределение **Intensity** и задайте значение `1`.
+1. Выберите **Volume** с назначенным Volume Profile и нажмите **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
+2. Нажмите **Register in HDRP**, если Inspector сообщает об отсутствии регистрации. Эффект должен находиться в списке **Before Post Process**.
+3. Включите Volumetric Fog и проверьте действующие Frame Settings камеры.
+4. Включите переопределение **Intensity** и задайте значение `1`.
 
 Начните с небольшого Spread и подбирайте его после настройки исходного освещения. Чтобы посмотреть, какой свет HDRP передаёт эффекту, выберите режим **Volumetric Light**.
 

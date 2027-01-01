@@ -6,6 +6,12 @@ SSVLS is a volumetric light scattering effect for Unity HDRP. It adds a soft hal
 
 The effect uses HDRP’s existing volumetric lighting and preserves the original beam core as the halo expands. It runs as a custom post-process and does not require Path Tracing.
 
+## Release
+
+**1.0 — Initial release.**
+
+[Release notes](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/tag/v1.0.0) · [Download ZIP](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/download/v1.0.0/SSVLS-1.0.0.zip)
+
 ## Comparison
 
 SSVLS OFF on the left, SSVLS ON on the right.
@@ -37,15 +43,38 @@ Other Unity versions, graphics APIs, and XR configurations have not been verifie
 
 ## Development status
 
-The current source files are available in [SSVLS](SSVLS). The distribution ZIP has not been reimported into a clean Unity project. Area Light volumetric support is still in development.
+Source files are available in [SSVLS](SSVLS). Installation through Package Manager and import of the release ZIP into a clean Unity project have not been verified. Area Light volumetric support is still in development.
+
+## Installation
+
+Choose one installation method.
+
+### Unity Package Manager
+
+1. Open **Window → Package Management → Package Manager**.
+2. Open the **+** menu and select **Install package from git URL…** (called **Add package from git URL…** in some Unity versions).
+3. Paste the following URL and confirm installation:
+
+   ```text
+   https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity.git?path=/SSVLS#v1.0.0
+   ```
+
+The package is installed from the repository’s `SSVLS` directory at version `1.0.0`. Unity needs Git installed and available on the system PATH.
+
+### Manual installation
+
+1. Download the ZIP from the [Release](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/tag/v1.0.0) and extract it.
+2. Copy the `SSVLS` folder and `SSVLS.meta` into your project’s `Assets` directory.
+3. Wait for Unity to finish importing and compiling.
+
+You can also copy `SSVLS` and `SSVLS.meta` directly from a clone of this repository.
 
 ## Setup
 
-1. [Download SSVLS (ZIP)](https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/raw/refs/heads/main/Downloads/SSVLS-1.0.0.zip), extract it, and copy its `Assets` folder into your Unity project root. Alternatively, copy the repository’s `SSVLS` folder and `SSVLS.meta` into your project’s `Assets` directory. Wait for compilation to finish.
-2. Select a **Volume** with an assigned Volume Profile. Click **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
-3. Click **Register in HDRP** if the Inspector reports that registration is missing. The effect belongs in **Before Post Process**.
-4. Enable Volumetric Fog and check the camera’s effective Frame Settings.
-5. Enable the **Intensity** override and set it to `1`.
+1. Select a **Volume** with an assigned Volume Profile. Click **Add Override → Nikki Jam → Screen Space Volumetric Light Scattering**.
+2. Click **Register in HDRP** if the Inspector reports that registration is missing. The effect belongs in **Before Post Process**.
+3. Enable Volumetric Fog and check the camera’s effective Frame Settings.
+4. Enable the **Intensity** override and set it to `1`.
 
 Start with a small Spread value and adjust it after setting up the source lighting. To check what HDRP is providing to the effect, select **Volumetric Light** in the preview settings.
 

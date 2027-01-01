@@ -3,11 +3,20 @@
   "displayName": "Nikki Jam - Screen Space Volumetric Light Scattering",
   "version": "1.0.0",
   "unity": "6000.7",
-  "description": "Depth-aware redistribution of HDRP integrated volumetric lighting.",
+  "description": "Version 1.0 — initial release. Screen-space volumetric light scattering for Unity HDRP. No Path Tracing required.",
   "author": {
     "name": "Nikki Jam"
   },
   "dependencies": {
     "com.unity.render-pipelines.high-definition": "17.7.0"
+  },
+  "documentationUrl": "https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity#readme",
+  "changelogUrl": "https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/releases/tag/v1.0.0",
+  "licensesUrl": "https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity/blob/main/LICENSE",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nikki-Jam/Screen-Space-Volumetric-Light-Scattering-for-Unity.git",
+    "directory": "SSVLS"
   }
 }
